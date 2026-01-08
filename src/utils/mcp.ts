@@ -78,11 +78,26 @@ export function FillEnvOrHeaders(
   return $envOrHeaders;
 }
 
-export function purifyServer(server: IMCPServer): Omit<IMCPServer, 'type' | 'key' > {
+/**
+ * Backwards-compatible alias for older code/tests.
+ * Prefer using `FillEnvOrHeaders` for new code.
+ */
+export function FillEnv(
+  env: Record<string, string> | undefined,
+  params: { [key: string]: string },
+): Record<string, string> {
+  return FillEnvOrHeaders(env, params);
+}
+
+export function purifyServer(
+  server: IMCPServer,
+): Omit<IMCPServer, "type" | "key" | "capabilities"> {
   return {
     name: server.name,
     description: server.description,
     url: server.url,
+    homepage: server.homepage,
+    proxy: server.proxy,
     command: server.command,
     ...(server.args?.length ? { args: server.args } : {}),
     ...(Object.keys(server.headers || {}).length

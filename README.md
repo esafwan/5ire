@@ -55,6 +55,10 @@ These components are required as they constitute the runtime environment for the
 
 For detailed installation instructions, please see our [Installation Guide](INSTALLATION.md).
 
+Developer documentation for how MCP servers are **preset/added**, how the “server library” works (market + one‑click install), where the config is stored, and how tool calls run at runtime:
+
+- `docs/MCP.md`
+
 <br/>
 
 ### 💪 Getting involved
