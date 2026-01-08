@@ -48,7 +48,7 @@
       "\\.(css|less|sass|scss)$": "identity-obj-proxy",
       "electron": "<rootDir>/test/mocks/electron.js",
       "electron-log": "<rootDir>/test/mocks/electron-log.js",
-      "env.js": "<rootDir>/node_modules/@xenova/transformers/src/env.test.js"
+      "env.js": "<rootDir>/test/mocks/env.js"
     },
     "setupFiles": [
       "./.erb/scripts/check-build-exists.ts"

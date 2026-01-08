@@ -107,6 +107,10 @@ Error: MCP error -1: Connection closed
 
 You may need to set up the relevant MCP tool servers. Check the project documentation for specific MCP tools used.
 
+For how MCP servers are **managed (market + deep links + manual)**, where `mcp.json` lives, placeholder/parameter syntax, and the end-to-end runtime flow (activate → list tools → tool calls), see:
+
+- `docs/MCP.md`
+
 ## Troubleshooting
 
 ### Supabase Connection Issues
